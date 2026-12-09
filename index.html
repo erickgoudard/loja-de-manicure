@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andressa & Queens | Beleza, Confiança e Poder</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVEGAÇÃO -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#inicio" class="logo-link">
+                <img src="Logo.jpeg" alt="Logo Andressa & Queens" class="logo-img">
+                <div class="logo-texto">
+                    <span class="logo-titulo">Andressa & Queens</span>
+                    <span class="logo-subtitulo">Beleza • Confiança • Poder</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre Nós</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a href="#agendamento" class="btn-primario btn-nav">
+                Agendar Horário
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. INÍCIO (HERO) -->
+    <section id="inicio" class="hero">
+        <div class="container grid-2 items-center">
+            <div class="hero-conteudo">
+                <span class="badge-logo">Beleza • Confiança • Poder</span>
+                <h1 class="hero-titulo">Sua coroa começa no cuidado com você</h1>
+                <p class="hero-descricao">
+                    Unhas impecáveis e cabelos cheios de brilho e movimento. Um espaço exclusivo onde cada detalhe é pensado para transformar o seu visual e fazer você se sentir imparável.
+                </p>
+                <div class="hero-acoes">
+                    <a href="#agendamento" class="btn-primario btn-lg">Agendar Agora</a>
+                    <a href="#catalogo" class="btn-secundario btn-lg">Ver Catálogo</a>
+                </div>
+            </div>
+
+            <div class="hero-midia">
+                <div class="moldura-hero">
+                    <img src="unha 4.jpeg" alt="Trabalho Andressa & Queens" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SOBRE NÓS -->
+    <section id="sobre" class="secao-clara secao-borda">
+        <div class="container grid-2 items-center">
+            <div class="sobre-midia">
+                <img src="unha 1.jpeg" alt="Ambiente Andressa & Queens" class="sobre-img">
+            </div>
+            <div class="sobre-conteudo">
+                <span class="kicker texto-destaque">Sobre Nós</span>
+                <h2 class="titulo-secao">Andressa & Queens</h2>
+                <p class="texto-paragrafo">
+                    Criamos a Andressa & Queens para que cada cliente se sinta única, confiante e poderosa. Unimos técnica apurada, estética refinada e cuidado real com a saúde das unhas e dos cabelos.
+                </p>
+                <p class="texto-paragrafo">
+                    Utilizamos materiais esterilizados e produtos selecionados para entregar acabamento impecável, durabilidade e uma experiência tranquila do início ao fim.
+                </p>
+                <div class="sobre-metricas">
+                    <div>
+                        <p class="metrica-valor texto-destaque">100%</p>
+                        <p class="metrica-label">Higiene e Esterilização</p>
+                    </div>
+                    <div>
+                        <p class="metrica-valor texto-destaque">4.9 ★</p>
+                        <p class="metrica-label">Avaliação das Clientes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CATÁLOGO DE SERVIÇOS (UNHAS E CABELOS) -->
+    <section id="catalogo" class="secao">
+        <div class="container">
+            <div class="cabecalho-centro">
+                <span class="kicker texto-destaque">Serviços & Valores</span>
+                <h2 class="titulo-secao">Nosso Catálogo</h2>
+                <p class="subtitulo-secao">Confira nossos procedimentos de unhas e cabelos com preços e descrições detalhadas.</p>
+
+                <div class="filtros">
+                    <button type="button" onclick="filtrarCatalogo('unhas', this)" class="filtro-btn ativo-custom">
+                        Unhas
+                    </button>
+                    <button type="button" onclick="filtrarCatalogo('cabelos', this)" class="filtro-btn">
+                        Cabelos
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid-3" id="lista-servicos">
+                <!-- Serviço 1: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="unha 7.jpeg" alt="Alongamento em Fibra" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 160,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Alongamento em Fibra de Vidro</h3>
+                            <p class="servico-desc">
+                                Acabamento delicado, resistência e naturalidade. Inclui cutilagem precisa e esmaltação em gel.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Alongamento em Fibra de Vidro - R$ 160,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 2: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=80" alt="Manicure e Pedicure" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 75,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Combo Pé e Mão</h3>
+                            <p class="servico-desc">
+                                Cutilagem completa, esfoliação e hidratação nos pés com esmaltação nas cores da estação.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Combo Pé e Mão - R$ 75,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 3: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=600&q=80" alt="Banho de Gel" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 110,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Blindagem em Gel</h3>
+                            <p class="servico-desc">
+                                Proteção reforçada para unhas naturais, evitando quebras e mantendo o brilho por mais tempo.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Blindagem em Gel - R$ 110,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 4: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" alt="Manutenção de Fibra" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 95,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Manutenção de Fibra de Vidro</h3>
+                            <p class="servico-desc">
+                                Nivelamento da estrutura, troca de formato ou cor e cutilagem detalhada para renovar seu alongamento.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Manutenção de Fibra de Vidro - R$ 95,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 5: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=600&q=80" alt="Esmaltação em Gel" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 65,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Esmaltação em Gel</h3>
+                            <p class="servico-desc">
+                                Brilho intenso e secagem imediata em cabine LED, com durabilidade de até 20 dias sem descascar.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Esmaltação em Gel - R$ 65,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 6: Unhas -->
+                <article class="servico-card" data-categoria="unhas">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=600&q=80" alt="Spa dos Pés" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Unhas</span>
+                                <span class="servico-preco">R$ 60,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Spa dos Pés Completo</h3>
+                            <p class="servico-desc">
+                                Esfoliação profunda, remoção de calosidades, hidratação intensiva e massagem relaxante.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Spa dos Pés Completo - R$ 60,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 7: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Corte e Escova" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 120,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Corte + Escova Modelada</h3>
+                            <p class="servico-desc">
+                                Corte alinhado ao seu estilo e formato de rosto, com lavagem relaxante e escova modelada.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Corte + Escova Modelada - R$ 120,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 8: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Reconstrução Capilar" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 150,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Reconstrução Capilar</h3>
+                            <p class="servico-desc">
+                                Tratamento nutritivo e reconstrutor para devolver maciez, alinhamento e brilho intenso aos fios.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Reconstrução Capilar - R$ 150,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 9: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80" alt="Iluminado" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 380,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Morena Iluminada</h3>
+                            <p class="servico-desc">
+                                Iluminação suave em tons dourados e champanhe com proteção dos fios e tonalização.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Morena Iluminada - R$ 380,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 10: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Progressiva Orgânica" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 220,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Progressiva Orgânica</h3>
+                            <p class="servico-desc">
+                                Alinhamento térmico livre de formol que reduz o frizz, sela as cutículas e garante efeito liso natural.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Progressiva Orgânica - R$ 220,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 11: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=600&q=80" alt="Hidratação Profunda" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 90,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Hidratação Profunda + Escova</h3>
+                            <p class="servico-desc">
+                                Reposição hídrica com máscaras profissionais para devolver leveza, movimento e toque sedoso.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Hidratação Profunda + Escova - R$ 90,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Serviço 12: Cabelos -->
+                <article class="servico-card" data-categoria="cabelos">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Cronograma Capilar" class="servico-img">
+                        <div class="servico-corpo">
+                            <div class="servico-topo">
+                                <span class="servico-tag badge-logo">Cabelos</span>
+                                <span class="servico-preco">R$ 260,00</span>
+                            </div>
+                            <h3 class="servico-titulo">Cronograma Capilar (3 Sessões)</h3>
+                            <p class="servico-desc">
+                                Pacote completo com hidratação, nutrição e reconstrução personalizadas para recuperação total dos fios.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="servico-rodape">
+                        <button type="button" onclick="selecionarServico('Cronograma Capilar (3 Sessões) - R$ 260,00')" class="btn-primario btn-full">
+                            Agendar este serviço
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. AVALIAÇÕES DOS CLIENTES -->
+    <section id="avaliacoes" class="secao-clara secao-borda">
+        <div class="container">
+            <div class="cabecalho-centro">
+                <span class="kicker texto-destaque">Depoimentos</span>
+                <h2 class="titulo-secao">Avaliações das Clientes</h2>
+                <p class="subtitulo-secao">Quem passa por aqui sempre volta.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card-avaliacao">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Minhas unhas ficaram perfeitas e super naturais. O atendimento da Andressa e da equipe é maravilhoso!"
+                    </p>
+                    <div class="cliente-info">
+                        <div class="avatar-logo">MC</div>
+                        <div>
+                            <p class="cliente-nome">Mariana Costa</p>
+                            <p class="cliente-servico">Alongamento em Fibra</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-avaliacao">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Fiz morena iluminada e reconstrução. O tom combinou demais e meu cabelo continuou macio e brilhoso."
+                    </p>
+                    <div class="cliente-info">
+                        <div class="avatar-logo">JS</div>
+                        <div>
+                            <p class="cliente-nome">Juliana Silva</p>
+                            <p class="cliente-servico">Morena Iluminada</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-avaliacao">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="depoimento-texto">
+                        "Lugar lindo, elegante e acolhedor. Me sinto uma verdadeira rainha toda vez que saio daqui."
+                    </p>
+                    <div class="cliente-info">
+                        <div class="avatar-logo">FA</div>
+                        <div>
+                            <p class="cliente-nome">Fernanda Almeida</p>
+                            <p class="cliente-servico">Unhas & Cabelos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. AGENDAMENTO ONLINE -->
+    <section id="agendamento" class="secao-agendamento">
+        <div class="container-form">
+            <div class="cabecalho-centro">
+                <span class="kicker kicker-claro">Reserva Rápida</span>
+                <h2 class="titulo-secao titulo-branco">Agende seu Horário</h2>
+                <p class="subtitulo-secao subtitulo-claro">Preencha seus dados e envie direto para o WhatsApp da Andressa & Queens.</p>
+            </div>
+
+            <form onsubmit="enviarWhatsApp(event)" class="form-agendamento">
+                <div class="campo">
+                    <label for="nome">Seu Nome *</label>
+                    <input type="text" id="nome" required placeholder="Ex: Ana Paula">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Seu WhatsApp *</label>
+                    <input type="tel" id="telefone" required placeholder="(11) 99999-9999">
+                </div>
+
+                <div class="campo campo-full">
+                    <label for="servico">Serviço Desejado *</label>
+                    <select id="servico" required>
+                        <option value="">Selecione um procedimento...</option>
+                        <optgroup label="Unhas">
+                            <option value="Alongamento em Fibra de Vidro - R$ 160,00">Alongamento em Fibra de Vidro - R$ 160,00</option>
+                            <option value="Combo Pé e Mão - R$ 75,00">Combo Pé e Mão - R$ 75,00</option>
+                            <option value="Blindagem em Gel - R$ 110,00">Blindagem em Gel - R$ 110,00</option>
+                            <option value="Manutenção de Fibra de Vidro - R$ 95,00">Manutenção de Fibra de Vidro - R$ 95,00</option>
+                            <option value="Esmaltação em Gel - R$ 65,00">Esmaltação em Gel - R$ 65,00</option>
+                            <option value="Spa dos Pés Completo - R$ 60,00">Spa dos Pés Completo - R$ 60,00</option>
+                        </optgroup>
+                        <optgroup label="Cabelos">
+                            <option value="Corte + Escova Modelada - R$ 120,00">Corte + Escova Modelada - R$ 120,00</option>
+                            <option value="Reconstrução Capilar - R$ 150,00">Reconstrução Capilar - R$ 150,00</option>
+                            <option value="Morena Iluminada - R$ 380,00">Morena Iluminada - R$ 380,00</option>
+                            <option value="Progressiva Orgânica - R$ 220,00">Progressiva Orgânica - R$ 220,00</option>
+                            <option value="Hidratação Profunda + Escova - R$ 90,00">Hidratação Profunda + Escova - R$ 90,00</option>
+                            <option value="Cronograma Capilar (3 Sessões) - R$ 260,00">Cronograma Capilar (3 Sessões) - R$ 260,00</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Data Preferida *</label>
+                    <input type="date" id="data" required>
+                </div>
+
+                <div class="campo">
+                    <label for="horario">Horário Preferido *</label>
+                    <select id="horario" required>
+                        <option value="09:00">09:00</option>
+                        <option value="10:30">10:30</option>
+                        <option value="13:30">13:30</option>
+                        <option value="15:00">15:00</option>
+                        <option value="16:30">16:30</option>
+                        <option value="18:00">18:00</option>
+                    </select>
+                </div>
+
+                <div class="campo campo-full">
+                    <button type="submit" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Confirmar Agendamento no WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. CONTATOS E RODAPÉ -->
+    <footer id="contato" class="footer">
+        <div class="container grid-3 footer-grid">
+            <div>
+                <img src="Logo.jpeg" alt="Logo Andressa & Queens" class="footer-logo">
+                <h3 class="footer-titulo">Andressa & Queens</h3>
+                <p class="footer-slogan">Beleza • Confiança • Poder</p>
+                <div class="redes-sociais">
+                    <a href="https://www.instagram.com/andressayqueens?avpt=OHViemhvdHNpeWd3" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="footer-subtitulo">Contato & Endereço</h4>
+                <ul class="footer-lista">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Rua das Flores, 123 - Centro<br>São Paulo - SP</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>(11) 99999-9999</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>contato@andressaqueens.com.br</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-subtitulo">Horário de Funcionamento</h4>
+                <ul class="footer-horarios">
+                    <li><span>Terça a Sexta:</span> <strong>09:00 - 19:00</strong></li>
+                    <li><span>Sábado:</span> <strong>09:00 - 17:00</strong></li>
+                    <li><span>Domingo e Segunda:</span> <span class="fechado">Fechado</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-copy">
+            © 2026 Andressa & Queens. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
