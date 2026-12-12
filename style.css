@@ -1,14 +1,14 @@
 :root {
-    --bg-champagne: #faf5f2;
+    --bg-champagne: #fdfdfd;
     --bg-champagne-grad: #f4ebe4;
     --bg-card: #ffffff;
-    --champagne-nude: #e7d8ce;
-    --borda-bota: #d4b29c;
-    --dourado-rosado: #b88b72;
-    --dourado-escuro: #351400;
+    --champagne-nude: #f6d5dc;
+    --borda-bota: #deab7c;
+    --dourado-rosado: #aa7355;
+    --dourado-escuro: #c12570;
     --grafite-escuro: #2c2523;
     --footer-bg: #1f1a18;
-    --texto-suave: #665b56;
+    --texto-suave: #66524e;
     --borda-suave: #ede2da;
 }
 
@@ -98,7 +98,7 @@ button, input, select {
     width: 100%;
     background-color: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(8px);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 1px 3px rgba(177, 99, 3, 0.77);
     border-bottom: 1px solid var(--borda-suave);
     z-index: 50;
 }
@@ -304,7 +304,7 @@ button, input, select {
 }
 
 .hero-acoes .btn-lg {
-    box-shadow: 0 4px 12px rgba(44, 37, 35, 0.12);
+    box-shadow: 0 4px 12px rgba(238, 55, 4, 0.12);
 }
 
 .hero-midia {
@@ -336,7 +336,7 @@ button, input, select {
     height: 400px;
     object-fit: cover;
     border-radius: 24px;
-    box-shadow: 0 10px 15px -3px rgba(158, 54, 25, 0.08);
+    box-shadow: 0 10px 15px -3px rgba(121, 38, 15, 0.88);
     border: 1px solid var(--borda-suave);
 }
 
@@ -477,24 +477,22 @@ button, input, select {
     border-radius: 16px;
 }
 
-.estrelas {
-    display: flex;
-    gap: 4px;
-    color: var(--dourado-rosado);
-    margin-bottom: 16px;
-}
-
-.depoimento-texto {
-    color: var(--grafite-escuro);
-    font-style: italic;
-    margin-bottom: 24px;
-    line-height: 1.6;
-}
-
 .cliente-info {
     display: flex;
     align-items: center;
     gap: 12px;
+    margin-bottom: 16px;
+}
+
+.avatar-foto {
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    object-fit: cover;
+    object-position: top;
+    flex-shrink: 0;
+    background-color: var(--champagne-nude);
+    border: 1px solid var(--borda-suave);
 }
 
 .avatar-logo {
@@ -508,6 +506,7 @@ button, input, select {
     justify-content: center;
     font-weight: 700;
     font-size: 14px;
+    flex-shrink: 0;
 }
 
 .cliente-nome {
@@ -519,6 +518,20 @@ button, input, select {
 .cliente-servico {
     font-size: 12px;
     color: var(--texto-suave);
+}
+
+.estrelas {
+    display: flex;
+    gap: 4px;
+    color: var(--dourado-rosado);
+    margin-bottom: 14px;
+}
+
+.depoimento-texto {
+    color: var(--grafite-escuro);
+    font-style: italic;
+    margin-bottom: 0;
+    line-height: 1.6;
 }
 
 /* 5. Agendamento */
@@ -574,7 +587,7 @@ button, input, select {
 
 .btn-whatsapp {
     width: 100%;
-    background-color: #108601; /* Marrom claro */
+    background-color: #492000; /* Marrom claro */
     color: #ffffff;
     font-weight: 700;
     font-size: 18px;
@@ -591,7 +604,7 @@ button, input, select {
 }
 
 .btn-whatsapp:hover {
-    background-color: #29b417; /* Leve escurecida ao passar o mouse */
+    background-color: #613005; /* Leve escurecida ao passar o mouse */
 }
 
 /* Estado quando clicado novamente: fundo marrom escuro */
@@ -688,7 +701,7 @@ button, input, select {
     flex-direction: column;
     gap: 8px;
     font-size: 14px;
-    color: #d6c5ba;
+    color: #ffffff;
 }
 
 .footer-horarios li {
@@ -706,7 +719,7 @@ button, input, select {
 }
 
 .footer-copy {
-    border-top: 1px solid #332b28;
+    border-top: 1px solid #3f281f;
     margin-top: 48px;
     padding-top: 32px;
     text-align: center;
